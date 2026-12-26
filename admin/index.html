@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Admin | Anugraha Constructions</title>
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/src/admin.css">
+</head>
+<body>
+<noscript>The admin area needs JavaScript.</noscript>
+<section id="login" hidden>
+  <form id="loginForm">
+    <img src="/images/logo.webp" alt="" width="420" height="304">
+    <h1>Admin login</h1>
+    <p>For Anugraha Constructions staff only.</p>
+    <label>Username<input name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <label class="check"><input type="checkbox" id="showPass">Show password</label>
+    <p class="error" role="alert" hidden></p>
+    <button class="btn">Log in</button>
+    <a href="/">Back to the website</a>
+  </form>
+</section>
+<div id="app" hidden>
+  <aside>
+    <a class="brand" href="/admin/#projects"><img src="/images/logo.webp" alt="" width="420" height="304"><span>Anugraha admin</span></a>
+    <nav id="tabs" aria-label="Admin sections"></nav>
+    <div class="side-end"><a href="/" target="_blank" rel="noopener">View website</a><button id="logout" type="button">Log out</button></div>
+  </aside>
+  <main id="view" tabindex="-1"></main>
+</div>
+<dialog id="editor" aria-labelledby="editorTitle"></dialog>
+<dialog id="confirm" aria-labelledby="confirmTitle"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="/src/admin.js"></script>
+</body>
+</html>

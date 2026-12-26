@@ -1,0 +1,8 @@
+node_modules
+dist
+site
+dist-demo
+.wrangler
+.dev.vars
+# full copy of film.0.bin + film.1.bin joined together
+film-source/film-d.bin

@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "anugraha-constructions",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-06-01",
+  "send_metrics": false,
+  "assets": { "directory": "./site", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  // Before going online: run "npx wrangler d1 create anugraha" and paste the id it prints here
+  "d1_databases": [{ "binding": "DB", "database_name": "anugraha", "database_id": "REPLACE_BEFORE_GOING_ONLINE", "migrations_dir": "migrations" }]
+}
