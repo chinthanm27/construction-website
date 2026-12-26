@@ -1,8 +1,8 @@
+# Downloaded again by "npm install"
 node_modules
-dist
-site
-dist-demo
+# Local database: admin login and customers' enquiries. Never upload
 .wrangler
 .dev.vars
-# full copy of film.0.bin + film.1.bin joined together
-film-source/film-d.bin
+# Old and practice builds
+dist
+dist-demo

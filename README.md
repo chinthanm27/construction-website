@@ -1,5 +1,19 @@
 # Anugraha Constructions website
 
+[![The house being built, from the website](docs/preview.gif)](docs/website-tour.mp4)
+
+**Videos:** [tour of the website](docs/website-tour.mp4) · [the build film](docs/build-film.mp4)
+
+| | |
+|---|---|
+| ![Home page](docs/home.jpg) | ![Build film on scroll](docs/build.jpg) |
+| ![Inside the house](docs/interior.jpg) | ![Live 3D model](docs/3d-model.jpg) |
+| ![Projects](docs/projects.jpg) | ![Contact form](docs/contact.jpg) |
+| ![Admin login](docs/admin-login.jpg) | ![Managing projects in the admin](docs/admin-projects.jpg) |
+| ![Adding a project](docs/admin-add.jpg) | <img src="docs/phone.jpg" alt="On a phone" width="240"> |
+
+## Run it
+
     npm install
     npm run admin    # create the admin login on this computer (or give it a new password)
     npm start        # website, admin and database on this computer: http://localhost:5173
